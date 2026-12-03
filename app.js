@@ -165,9 +165,9 @@ function startWishBall(){
       $("wishOrb").querySelector("b").textContent="WISH BALL";
       $("stageLabel").textContent="PEMENANG";
       $("winnerName").textContent=winner.name;
-      $("winnerNo").textContent=`No. peserta ${winner.no} • ${prize}`;
+      $("winnerNo").textContent=`${prize}`;
       renderResults();render();
-      $("winnerName").textContent=winner.name;$("winnerNo").textContent=`No. peserta ${winner.no} • ${prize}`;
+      $("winnerName").textContent=winner.name;$("winnerNo").textContent=`${prize}`;
       showToast(`${winner.name} memenangkan ${prize}`);
       setTimeout(()=>$("wishStage").classList.remove("wish-winner"),1300);
     }
