@@ -109,7 +109,7 @@ function renderResults(){
   const el=$("results");
   if(!state.winners.length){el.className="results empty";el.innerHTML='<div class="empty-icon">🏆</div><p>Belum ada pemenang.</p><small>Pemenang akan muncul setelah Wish Ball selesai.</small>';return}
   el.className="results";
-  el.innerHTML=state.winners.map((w,i)=>`<div class="result-row"><div class="result-num">${String(i+1).padStart(2,"0")}</div><div><div class="result-prize">${escapeHtml(w.prize)}</div><div class="result-name">${escapeHtml(w.name)}</div><div class="result-meta">No. peserta ${w.no}</div></div></div>`).join("");
+  el.innerHTML=state.winners.map((w,i)=>`<div class="result-row"><div class="result-num">${String(i+1).padStart(2,"0")}</div><div><div class="result-prize">${escapeHtml(w.prize)}</div><div class="result-name">${escapeHtml(w.name)}</div></div></div>`).join("");
 }
 function spinPrize(){
   if(spinning||drawing||state.pendingPrizeIndex!==null)return;
