@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1020">
+  <title>Doorprize Akhir Tahun 2026</title>
+  <!-- RIZZ favicon: cache-busted and compatible with browser tabs -->
+  <link rel="icon" href="./favicon.ico?v=3" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="./rizz-logo.png?v=3">
+  <link rel="icon" type="image/png" sizes="192x192" href="./rizz-logo.png?v=3">
+  <link rel="apple-touch-icon" href="./rizz-logo.png?v=3">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div>
+        <div class="eyebrow">ACARA AKHIR TAHUN 2026</div>
+        <h1>DOORPRIZE <span>LUCKY DRAW</span></h1>
+        <p class="subtitle">71 Karyawan • Hadiah Acak • Setiap pemenang hanya bisa menang satu kali</p>
+      </div>
+      <div class="top-actions">
+        <button id="fullscreenBtn" class="btn ghost">⛶ Layar Penuh</button>
+        <button id="resetBtn" class="btn danger">↺ Reset</button>
+      </div>
+    </header>
+
+    <main class="arena-grid">
+      <section class="wheel-card">
+        <div class="arena-head">
+          <div><div class="label">🎁 UNDIAN HADIAH</div><h2>Putar Roda Keberuntungan</h2></div>
+          <div class="counter"><strong id="drawnCount">0</strong><span id="totalPrizeLabel">/ 20</span></div>
+        </div>
+        <div class="wheel-wrap">
+          <div class="wheel-pointer">▼</div>
+          <canvas id="prizeWheel" width="700" height="700" aria-label="Roda undian hadiah"></canvas>
+        </div>
+        <div class="wheel-round" id="wheelRound">RONDE 1</div>
+        <h2 class="wheel-prize" id="prizeTitle">Putar roda untuk memilih hadiah</h2>
+        <p class="wheel-hint" id="wheelHint">Putar roda untuk menentukan hadiah berikutnya</p>
+        <button id="spinPrizeBtn" class="draw-btn">🎡 PUTAR HADIAH</button>
+      </section>
+
+      <section class="wish-card">
+        <div class="arena-head">
+          <div><div class="label">✦ WISH BALL</div><h2>Siapa yang Beruntung?</h2></div>
+          <span class="participant-pill" id="participantCount">71 peserta</span>
+        </div>
+        <div class="wish-stage" id="wishStage">
+          <div class="wish-orb" id="wishOrb"><span>✦</span><b>WISH BALL</b><small>Gup. menang</small></div>
+        </div>
+        <div class="wish-status" id="stageLabel">SIAP</div>
+        <div class="wish-result">
+          <div class="trophy">🏆</div>
+          <div class="winner-name" id="winnerName">MENUNGGU HADIAH</div>
+          <div class="winner-no" id="winnerNo">Pilih hadiah terlebih dahulu</div>
+        </div>
+        <button id="drawBtn" class="draw-btn wish-btn" disabled>✨ MULAI WISH BALL</button>
+      </section>
+    </main>
+
+    <section class="results-panel">
+      <div class="side-head">
+        <div><div class="label">🏆 HASIL UNDIAN</div><h3>Daftar Pemenang</h3></div>
+        <button id="exportBtn" class="btn small">⇩ Export CSV</button>
+      </div>
+      <div id="results" class="results empty">
+        <div class="empty-icon">🏆</div><p>Belum ada pemenang.</p><small>Pemenang akan muncul setelah Wish Ball selesai.</small>
+      </div>
+    </section>
+
+    <section class="prize-panel">
+      <div class="panel-head">
+        <div>
+          <div class="label">PENGATURAN HADIAH</div>
+          <h3>Pengaturan Hadiah Doorprize</h3>
+          <p>Tambah atau hapus hadiah sesuai kebutuhan. Perubahan tersimpan di browser ini.</p>
+          <div class="prize-count" id="prizeCount">20 hadiah</div>
+        </div>
+        <div class="prize-actions"><button id="addPrizeBtn" class="btn">＋ Tambah Hadiah</button><button id="savePrizesBtn" class="btn secondary">✓ Simpan Hadiah</button></div>
+      </div>
+      <div id="prizeInputs" class="prize-grid"></div>
+    </section>
+
+    <footer>
+      <span>Doorprize Akhir Tahun 2026</span>
+      <span>•</span>
+      <span>Data peserta: Sheet “List Doorprize” • 71 karyawan</span>
+    </footer>
+  </div>
+
+  <div id="toast" class="toast"></div>
+  <script src="participants.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
