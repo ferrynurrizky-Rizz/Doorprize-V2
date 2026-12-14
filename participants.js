@@ -1,32 +1,16 @@
-/* Data peserta dari sheet "List Doorprize" — 71 karyawan. */
+/* Data peserta Doorprize terbaru — 54 peserta. */
 window.PARTICIPANTS = [
   {
-    "no": 1,
+    "no": 5,
     "name": "WIDI WILLIAM"
   },
   {
-    "no": 2,
+    "no": 6,
     "name": "NEVYRA AYUNI BIKHAIRI"
   },
   {
-    "no": 3,
-    "name": "GEEBYLLA RAGGY"
-  },
-  {
-    "no": 4,
-    "name": "MUALINADYA PARAMITA"
-  },
-  {
-    "no": 5,
-    "name": "BRIANTO WIJAYA"
-  },
-  {
-    "no": 6,
-    "name": "SHAFIRNA UTAMI"
-  },
-  {
     "no": 7,
-    "name": "FREDDY FRANZ"
+    "name": "MUALINADYA PARAMITA"
   },
   {
     "no": 8,
@@ -50,238 +34,186 @@ window.PARTICIPANTS = [
   },
   {
     "no": 13,
-    "name": "HESTI PUTRI KEN RISTRI"
-  },
-  {
-    "no": 14,
     "name": "KRISNA SETIAWAN"
   },
   {
-    "no": 15,
+    "no": 14,
     "name": "MANDRA BHAWAWIGUNA"
   },
   {
-    "no": 16,
+    "no": 15,
     "name": "HANA SUKMA ANDERA"
   },
   {
-    "no": 17,
+    "no": 16,
     "name": "LUSI WAHYUNI"
   },
   {
-    "no": 18,
+    "no": 17,
     "name": "ANGGIT CAHYO PERMONO"
   },
   {
-    "no": 19,
-    "name": "AHMAD FERRY NUR RIZKI"
-  },
-  {
-    "no": 20,
+    "no": 18,
     "name": "MIA FEBRIYANI"
   },
   {
-    "no": 21,
-    "name": "MUHAMMAD SUDI ANGGORO SAPUTRO"
-  },
-  {
-    "no": 22,
-    "name": "SUHERMAN"
-  },
-  {
-    "no": 23,
-    "name": "MULYADI"
-  },
-  {
-    "no": 24,
-    "name": "ARI MAULANA"
-  },
-  {
-    "no": 25,
-    "name": "ABDUL AZIS"
-  },
-  {
-    "no": 26,
-    "name": "BELLA PRAMESWARI PUTRI DJAELANI"
-  },
-  {
-    "no": 27,
+    "no": 19,
     "name": "MOH NASRULLAH ZAKARIA"
   },
   {
-    "no": 28,
-    "name": "GATOT SUPRIYADI"
-  },
-  {
-    "no": 29,
+    "no": 20,
     "name": "HASTO CAHYO PRASETYO"
   },
   {
-    "no": 30,
+    "no": 21,
     "name": "RESSA RIZKY RAMDHANI"
   },
   {
-    "no": 31,
-    "name": "MUHAMMAD MAHFUD"
-  },
-  {
-    "no": 32,
+    "no": 22,
     "name": "MISTIKA OKTAVIANI"
   },
   {
-    "no": 33,
-    "name": "PUTERA SEMITOA DASALAM BARDHANY"
-  },
-  {
-    "no": 34,
+    "no": 23,
     "name": "TAZKIA NADIA"
   },
   {
-    "no": 35,
-    "name": "MUHAMMAD RIDHWAN RIADY"
-  },
-  {
-    "no": 36,
-    "name": "ALIFIA BAHAR"
-  },
-  {
-    "no": 37,
+    "no": 24,
     "name": "JESSICA ALVINA MULIAWAN"
   },
   {
-    "no": 38,
+    "no": 25,
     "name": "FAZILA RAHMA EISA"
   },
   {
-    "no": 39,
+    "no": 26,
     "name": "THERESA EVANGELIA"
   },
   {
-    "no": 40,
+    "no": 27,
     "name": "ARIEF AFFANDI"
   },
   {
-    "no": 41,
+    "no": 28,
     "name": "HADI ALAUDDIN"
   },
   {
-    "no": 42,
+    "no": 29,
     "name": "OKTAVIANI HIDAYAT"
   },
   {
-    "no": 43,
+    "no": 30,
     "name": "MOCHAMMAD BASTOMI"
   },
   {
-    "no": 44,
+    "no": 31,
     "name": "ALDA MAYTHA PUTRI"
   },
   {
-    "no": 45,
+    "no": 32,
     "name": "IRMA YUDHA ARIANDINI"
   },
   {
-    "no": 46,
+    "no": 33,
     "name": "ANNISA AVRILIYANTI"
   },
   {
-    "no": 47,
+    "no": 34,
     "name": "SONYA MAVI OLA"
   },
   {
-    "no": 48,
+    "no": 35,
     "name": "SEPTIA NURMALASARI"
   },
   {
-    "no": 49,
+    "no": 36,
     "name": "RICHY DANIEL PANGARIBUAN"
   },
   {
-    "no": 50,
+    "no": 37,
     "name": "SIGIT WAHYUDIYANTO"
   },
   {
-    "no": 51,
+    "no": 38,
     "name": "WILDAN FAHMI"
   },
   {
-    "no": 52,
+    "no": 39,
     "name": "HANS LEONARDO"
   },
   {
-    "no": 53,
+    "no": 40,
     "name": "VINKA ZAIN"
   },
   {
-    "no": 54,
+    "no": 41,
     "name": "KEZIA ROSANA"
   },
   {
-    "no": 55,
+    "no": 42,
     "name": "ANTONIA DEVANI CHRISTIANA ANGELI"
   },
   {
-    "no": 56,
+    "no": 43,
     "name": "AKHMAD ZAKIR"
   },
   {
-    "no": 57,
+    "no": 44,
     "name": "ANNA PUSPITASARI"
   },
   {
-    "no": 58,
+    "no": 45,
     "name": "OCKY DWI ADITYA"
   },
   {
-    "no": 59,
+    "no": 46,
     "name": "PAK SARWO"
   },
   {
-    "no": 60,
+    "no": 47,
     "name": "LUSIYANTI"
   },
   {
-    "no": 61,
+    "no": 48,
     "name": "PANDU RADIAN RAFIUDIN"
   },
   {
-    "no": 62,
+    "no": 49,
     "name": "ANGGITA MURDIANINGSIH"
   },
   {
-    "no": 63,
+    "no": 50,
     "name": "YENI CHAERUNISAH"
   },
   {
-    "no": 64,
+    "no": 51,
     "name": "ALVIRA SAFITRI"
   },
   {
-    "no": 65,
+    "no": 52,
     "name": "REYNOVASI"
   },
   {
-    "no": 66,
+    "no": 53,
     "name": "NUR USWATUN HASANAH"
   },
   {
-    "no": 67,
+    "no": 54,
     "name": "DITA WULANDARI"
   },
   {
-    "no": 68,
+    "no": 55,
     "name": "RAYHAN SHUHADA"
   },
   {
-    "no": 69,
+    "no": 56,
     "name": "ADE AYU SARI"
   },
   {
-    "no": 70,
+    "no": 57,
     "name": "BEBY REGILYA SAFITRI"
   },
   {
-    "no": 71,
+    "no": 58,
     "name": "ABDUL HASAN"
   }
 ];
