@@ -1,4 +1,4 @@
-/* Data peserta Doorprize terbaru — 54 peserta. */
+/* Data peserta Doorprize terbaru — 71 peserta. */
 window.PARTICIPANTS = [
   {
     "no": 5,
@@ -215,5 +215,74 @@ window.PARTICIPANTS = [
   {
     "no": 58,
     "name": "ABDUL HASAN"
+  }
+,
+  {
+    "no": 59,
+    "name": "GEEBYLLA RAGGY"
+  },
+  {
+    "no": 60,
+    "name": "BRIANTO WIJAYA"
+  },
+  {
+    "no": 61,
+    "name": "SHAFIRNA UTAMI"
+  },
+  {
+    "no": 62,
+    "name": "FREDDY FRANZ"
+  },
+  {
+    "no": 63,
+    "name": "HESTI PUTRI KEN RISTRI"
+  },
+  {
+    "no": 64,
+    "name": "AHMAD FERRY NUR RIZKI"
+  },
+  {
+    "no": 65,
+    "name": "MUHAMMAD SUDI ANGGORO SAPUTRO"
+  },
+  {
+    "no": 66,
+    "name": "SUHERMAN"
+  },
+  {
+    "no": 67,
+    "name": "MULYADI"
+  },
+  {
+    "no": 68,
+    "name": "ARI MAULANA"
+  },
+  {
+    "no": 69,
+    "name": "ABDUL AZIS"
+  },
+  {
+    "no": 70,
+    "name": "BELLA PRAMESWARI PUTRI DJAELANI"
+  },
+  {
+    "no": 71,
+    "name": "GATOT SUPRIYADI"
+  },
+  {
+    "no": 72,
+    "name": "MUHAMMAD MAHFUD"
+  },
+  {
+    "no": 73,
+    "name": "PUTERA SEMITOA DASALAM BARDHANY"
+  },
+  {
+    "no": 74,
+    "name": "MUHAMMAD RIDHWAN RIADY"
+  },
+  {
+    "no": 75,
+    "name": "ALIFIA BAHAR"
   }
 ];
